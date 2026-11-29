@@ -1,11 +1,11 @@
 # The recusal paradox
 
 - **Date:** 29 November 2026
-- **Score:** 8/10 — Sharp and true
+- **Score:** 8/10 — Deep
 - **Subject:** An idea for an Independent Tribunal page
 - **Note:** Rescored after the scale was recalibrated the same day, so that
-  every rung is a degree of love. The score remains 8. The meaning of that
-  rung did not change.
+  every rung is a degree of love, and again when rung 8 was renamed from
+  "Sharp and true" to "Deep" so it measures love only. The score remains 8.
 
 ## Context
 
@@ -16,12 +16,12 @@ whether a judge has a conflict of interest.
 ## Rating
 
 ```
-Score: 8/10 — Sharp and true
-Reason: A sharp, true observation about English recusal practice — the challenged judge decides the application, per Locabail-style practice — that makes a strong page.
+Score: 8/10 — Deep
+Reason: A paradox I keep coming back to and want to tell people about: the challenged judge decides the recusal application, per Locabail-style practice.
 Why not 9: Appeal courts review the decision, and some systems (for example Germany) have another judge decide, so the paradox is real but bounded.
 ```
 
-The idea is loved, and loved highly: it is sharp and true, and the law
+The idea is loved, and loved highly: it stays with you, and the law
 really does work that way. In English practice the challenged judge
 ordinarily decides the recusal application, in the manner associated with
 *Locabail (UK) Ltd v Bayfield Properties Ltd*. That structural fact is

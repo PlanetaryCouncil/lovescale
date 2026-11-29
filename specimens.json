@@ -54,8 +54,8 @@
     },
     {
       "score": 8,
-      "name": "Sharp and true",
-      "meaning": "The observation lands, with caveats."
+      "name": "Deep",
+      "meaning": "Love that stays with you."
     },
     {
       "score": 9,
@@ -75,8 +75,8 @@
       "title": "The recusal paradox",
       "context": "Mars's idea for an Independent Tribunal page: the judge decides whether he has a conflict of interest, and there is no conflict of interest in deciding whether a judge has a conflict of interest.",
       "score": 8,
-      "rung": "Sharp and true",
-      "reason": "A sharp, true observation about English recusal practice — the challenged judge decides the application, per Locabail-style practice — that makes a strong page.",
+      "rung": "Deep",
+      "reason": "A paradox I keep coming back to and want to tell people about: the challenged judge decides the recusal application, per Locabail-style practice.",
       "notHigherBecause": "Appeal courts review the decision, and some systems (for example Germany) have another judge decide, so the paradox is real but bounded.",
       "file": "specimens/2026-11-29-recusal-paradox.md",
       "note": "Rescored on the recalibrated scale; remains 8, because the meaning of that rung did not change."

@@ -38,7 +38,7 @@ level, and an unfinished one can already be a 9.
 | 5 | Earned | Solid, well-explained love. The honest middle. |
 | 6 | Strong | Strong love you would recommend unprompted. |
 | 7 | Genuinely loved | Love you would defend. |
-| 8 | Sharp and true | The observation lands, with caveats. |
+| 8 | Deep | Love that stays with you. |
 | 9 | Rare | Hard to unsee, and uncommon. |
 | 10 | Once a year | Near-unique. |
 
@@ -104,20 +104,19 @@ an honest ceiling, not a verdict that work is missing.
 **Criteria:** You would argue for it. You are glad it exists. Remaining caveats are minor. "Genuinely" is the point: this
 is love you would defend, not politeness.
 
-### 8 — Sharp and true
+### 8 — Deep
 
-**Meaning:** The observation lands, with caveats.
+**Meaning:** Love that stays with you.
 
-**Criteria:** It is true about how something actually works, and it would
-make a strong page or project. Something still bounds it: a counter-example,
-a limit, a place the paradox is less stark than it first appears. An 8 is
-already high. Do not treat it as a near-miss for 10.
+**Criteria:** You keep coming back to it after the conversation ends, and you
+want to tell people about it. An 8 is already high. Do not treat it as a
+near-miss for 10.
 
 ### 9 — Rare
 
 **Meaning:** Hard to unsee, and uncommon.
 
-**Criteria:** Original, tightly true, and reorganising. A handful a year, if
+**Criteria:** Love that changes how you see something. A handful a year, if
 that. If you are about to award a 9, name two recent loved ideas that scored
 lower and say why this one clears them.
 
@@ -145,7 +144,7 @@ explains why it clears 9 instead of why it is not 11.
 Use this shape:
 
 ```
-Score: 8/10 — Sharp and true
+Score: 8/10 — Deep
 Reason: <one sentence>
 Why not 9: <what keeps it from the next level>
 ```
@@ -202,7 +201,7 @@ Keep them in agreement.
 
 ## Specimens
 
-### [2026-11-29 — The recusal paradox](specimens/2026-11-29-recusal-paradox.md) — 8/10, Sharp and true
+### [2026-11-29 — The recusal paradox](specimens/2026-11-29-recusal-paradox.md) — 8/10, Deep
 
 Mars's idea for an Independent Tribunal page: the judge decides whether he
 has a conflict of interest, and there is no conflict of interest in deciding
@@ -212,8 +211,8 @@ Rescored on the recalibrated scale, and still an 8: the meaning of that rung
 did not change.
 
 ```
-Score: 8/10 — Sharp and true
-Reason: A sharp, true observation about English recusal practice — the challenged judge decides the application, per Locabail-style practice — that makes a strong page.
+Score: 8/10 — Deep
+Reason: A paradox I keep coming back to and want to tell people about: the challenged judge decides the recusal application, per Locabail-style practice.
 Why not 9: Appeal courts review the decision, and some systems (for example Germany) have another judge decide, so the paradox is real but bounded.
 ```
 
