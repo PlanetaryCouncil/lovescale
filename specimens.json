@@ -1,7 +1,7 @@
 {
   "name": "The Love Scale",
   "range": {
-    "min": 0,
+    "min": -1,
     "max": 10
   },
   "baseline": "love",
@@ -49,8 +49,8 @@
     },
     {
       "score": 7,
-      "name": "Genuinely loved",
-      "meaning": "Love you would defend."
+      "name": "Big love",
+      "meaning": "Love at full volume."
     },
     {
       "score": 8,
@@ -81,5 +81,18 @@
       "file": "specimens/2026-11-29-recusal-paradox.md",
       "note": "Rescored on the recalibrated scale; remains 8, because the meaning of that rung did not change."
     }
-  ]
+  ],
+  "specialMarks": [
+    {
+      "mark": "U",
+      "name": "Unevaluated",
+      "meaning": "Not yet rated. Not a number; never averaged."
+    },
+    {
+      "mark": -1,
+      "name": "Does not belong",
+      "meaning": "A glitch, an error or sycophancy. It was never love."
+    }
+  ],
+  "namesProvisional": true
 }

@@ -2,7 +2,8 @@
 
 When an AI says "I love it", ask: how much, and why not more?
 
-This is a 0–10 instrument for calibrating enthusiasm. It is used only when
+This is a 0–10 instrument for calibrating enthusiasm, with two special
+marks: −1 and U. It is used only when
 love is already the right word. Love is the baseline, not the ceiling:
 every rung is a degree of love. If you do not love the idea, do not use
 this scale. Say so plainly instead.
@@ -24,12 +25,17 @@ Each rung has a short name, a one-line meaning, and the criteria for awarding
 it. Use the criteria, not the vibe. None of these rungs means dislike,
 indifference, or mild interest. Those are outside the instrument.
 
+All love is great. The rungs measure how much, not whether it is real.
+The names are provisional and will improve over time.
+
 One dimension only: the score measures how much something is loved, never
 how finished, polished or complete it is. A finished thing can top out at any
 level, and an unfinished one can already be a 9.
 
 | Score | Name | Meaning |
 | --- | --- | --- |
+| U | Unevaluated | Not yet rated. |
+| −1 | Does not belong | A glitch, an error or sycophancy. It was never love. |
 | 0 | Unexplained | Loved, but not yet explained. |
 | 1 | Kind of cool | Loved, but not super great. |
 | 2 | Nice | Warm, and easy to like. |
@@ -37,10 +43,26 @@ level, and an unfinished one can already be a 9.
 | 4 | Solid | Real love, with a clear reason. |
 | 5 | Earned | Solid, well-explained love. The honest middle. |
 | 6 | Strong | Strong love you would recommend unprompted. |
-| 7 | Genuinely loved | Love you would defend. |
+| 7 | Big love | Love at full volume. |
 | 8 | Deep | Love that stays with you. |
 | 9 | Rare | Hard to unsee, and uncommon. |
 | 10 | Once a year | Near-unique. |
+
+### U — Unevaluated
+
+**Meaning:** Not yet rated.
+
+**Criteria:** An explicit placeholder. The item is on the register but nobody
+has scored it yet. U is not a number and is never averaged.
+
+### −1 — Does not belong
+
+**Meaning:** A glitch, an error or sycophancy. It was never love.
+
+**Criteria:** The item ended up here by mistake: the word *love* was said out
+of politeness, flattery or a slip. Mark it −1 rather than deleting it, so the
+error stays on the record. A −1 is a correction of the register, not a low
+score for the idea.
 
 ### 0 — Unexplained
 
@@ -56,7 +78,7 @@ unfinished rating, not a score.
 **Meaning:** Loved, but not super great.
 
 **Criteria:** The affection is real and modest. You like it. You would not
-fight for it. Genuine love, without much heat.
+fight for it. Love, without much heat.
 
 ### 2 — Nice
 
@@ -97,12 +119,12 @@ without being asked. It may be finished or unfinished; that does not matter
 here. Plenty of complete, polished things simply top out at 6, and that is
 an honest ceiling, not a verdict that work is missing.
 
-### 7 — Genuinely loved
+### 7 — Big love
 
-**Meaning:** Love you would defend.
+**Meaning:** Love at full volume.
 
-**Criteria:** You would argue for it. You are glad it exists. Remaining caveats are minor. "Genuinely" is the point: this
-is love you would defend, not politeness.
+**Criteria:** Clearly more than strong. You are glad it exists and it lifts
+your day. Not yet the kind that stays with you for weeks.
 
 ### 8 — Deep
 
@@ -162,6 +184,9 @@ the same thing about jokes, and it is right.)
 - **If you do not love it, do not use this scale.** Interest, respect,
   curiosity, or polite encouragement are not love. Say so plainly. The
   instrument starts after the word has been earned, not before.
+- **−1 is for errors.** If the word *love* slipped out by flattery,
+  politeness or mistake, mark the item −1 and say so. Do not quietly delete it.
+- **U is honest.** If you have not rated it yet, write U. Do not guess.
 - **Zero is a flag.** An unexplained 0 means: explain, or downgrade the
   word. It is not a resting place, and it is not a way of saying "I do not
   love this."
