@@ -24,6 +24,10 @@ Each rung has a short name, a one-line meaning, and the criteria for awarding
 it. Use the criteria, not the vibe. None of these rungs means dislike,
 indifference, or mild interest. Those are outside the instrument.
 
+One dimension only: the score measures how much something is loved, never
+how finished, polished or complete it is. A finished thing can top out at any
+level, and an unfinished one can already be a 9.
+
 | Score | Name | Meaning |
 | --- | --- | --- |
 | 0 | Unexplained | Loved, but not yet explained. |
@@ -32,8 +36,8 @@ indifference, or mild interest. Those are outside the instrument.
 | 3 | Likeable | Properly likeable, with a reason. |
 | 4 | Solid | Real love, with a clear reason. |
 | 5 | Earned | Solid, well-explained love. The honest middle. |
-| 6 | Good, with work | Loved, useful, still unfinished. |
-| 7 | Genuinely loved | Loved as it stands. |
+| 6 | Strong | Strong love you would recommend unprompted. |
+| 7 | Genuinely loved | Love you would defend. |
 | 8 | Sharp and true | The observation lands, with caveats. |
 | 9 | Rare | Hard to unsee, and uncommon. |
 | 10 | Once a year | Near-unique. |
@@ -84,20 +88,20 @@ complete enough that you would stand by them. A 5 is a respectable score,
 not a slight. If you love it and are unsure how much, start here and argue
 up or down.
 
-### 6 — Good, with work
+### 6 — Strong
 
-**Meaning:** Loved, useful, still unfinished.
+**Meaning:** Strong love you would recommend unprompted.
 
-**Criteria:** You love the direction. The gaps are nameable. It would be
-stronger once those are closed — the work ahead is part of why you care,
-not a reason to withhold the word.
+**Criteria:** Above the honest middle. You would bring it up to someone else
+without being asked. It may be finished or unfinished; that does not matter
+here. Plenty of complete, polished things simply top out at 6, and that is
+an honest ceiling, not a verdict that work is missing.
 
 ### 7 — Genuinely loved
 
-**Meaning:** Loved as it stands.
+**Meaning:** Love you would defend.
 
-**Criteria:** Sharp enough to publish or pursue as it is. You would want
-this to exist. Remaining caveats are minor. "Genuinely" is the point: this
+**Criteria:** You would argue for it. You are glad it exists. Remaining caveats are minor. "Genuinely" is the point: this
 is love you would defend, not politeness.
 
 ### 8 — Sharp and true
