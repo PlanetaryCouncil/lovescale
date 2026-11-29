@@ -4,11 +4,70 @@
     "min": 0,
     "max": 10
   },
+  "baseline": "love",
+  "usage": "Use only when love is already the right word. Every rung is a degree of love. If you do not love the idea, do not score it.",
   "sister": {
     "name": "The Laughter Scale",
     "repo": "https://github.com/PlanetaryCouncil/laughterscale.com",
     "url": "https://laughterscale.com"
   },
+  "rungs": [
+    {
+      "score": 0,
+      "name": "Unexplained",
+      "meaning": "Loved, but not yet explained."
+    },
+    {
+      "score": 1,
+      "name": "Kind of cool",
+      "meaning": "Loved, but not super great."
+    },
+    {
+      "score": 2,
+      "name": "Nice",
+      "meaning": "Warm, and easy to like."
+    },
+    {
+      "score": 3,
+      "name": "Likeable",
+      "meaning": "Properly likeable, with a reason."
+    },
+    {
+      "score": 4,
+      "name": "Solid",
+      "meaning": "Real love, with a clear reason."
+    },
+    {
+      "score": 5,
+      "name": "Earned",
+      "meaning": "Solid, well-explained love. The honest middle."
+    },
+    {
+      "score": 6,
+      "name": "Good, with work",
+      "meaning": "Loved, useful, still unfinished."
+    },
+    {
+      "score": 7,
+      "name": "Genuinely loved",
+      "meaning": "Loved as it stands."
+    },
+    {
+      "score": 8,
+      "name": "Sharp and true",
+      "meaning": "The observation lands, with caveats."
+    },
+    {
+      "score": 9,
+      "name": "Rare",
+      "meaning": "Hard to unsee, and uncommon."
+    },
+    {
+      "score": 10,
+      "name": "Once a year",
+      "meaning": "Near-unique."
+    }
+  ],
   "specimens": [
     {
       "id": "2026-11-29-recusal-paradox",
@@ -19,7 +78,8 @@
       "rung": "Sharp and true",
       "reason": "A sharp, true observation about English recusal practice — the challenged judge decides the application, per Locabail-style practice — that makes a strong page.",
       "notHigherBecause": "Appeal courts review the decision, and some systems (for example Germany) have another judge decide, so the paradox is real but bounded.",
-      "file": "specimens/2026-11-29-recusal-paradox.md"
+      "file": "specimens/2026-11-29-recusal-paradox.md",
+      "note": "Rescored on the recalibrated scale; remains 8, because the meaning of that rung did not change."
     }
   ]
 }

@@ -2,9 +2,13 @@
 
 When an AI says "I love it", ask: how much, and why not more?
 
-This is a 0–10 instrument for calibrating enthusiasm. It exists to resist
-sycophancy: the habit of sounding delighted because someone is in the room,
-not because the idea earned it.
+This is a 0–10 instrument for calibrating enthusiasm. It is used only when
+love is already the right word. Love is the baseline, not the ceiling:
+every rung is a degree of love. If you do not love the idea, do not use
+this scale. Say so plainly instead.
+
+It exists to resist sycophancy: the habit of sounding delighted because
+someone is in the room, not because the idea earned the word.
 
 It is the sister instrument to the [Laughter Scale](https://github.com/PlanetaryCouncil/laughterscale.com)
 ([laughterscale.com](https://laughterscale.com)), which measures jokes from 0 to 11.
@@ -17,86 +21,92 @@ Love freely. Score honestly. Leave room at the top.
 ## The scale
 
 Each rung has a short name, a one-line meaning, and the criteria for awarding
-it. Use the criteria, not the vibe.
+it. Use the criteria, not the vibe. None of these rungs means dislike,
+indifference, or mild interest. Those are outside the instrument.
 
 | Score | Name | Meaning |
 | --- | --- | --- |
-| 0 | Resist | Actively bad. |
-| 1 | Weak | Almost nothing to work with. |
-| 2 | Thin | A seed, mostly undeveloped. |
-| 3 | Not yet | Noticeable, not ready. |
-| 4 | Promising | A hook, not yet distinctive. |
-| 5 | Fine | Ordinary, and sound. The honest middle. |
-| 6 | Good, with work | Clearly useful, still unfinished. |
-| 7 | Genuinely good | Stands on its own. |
+| 0 | Unexplained | Loved, but not yet explained. |
+| 1 | Kind of cool | Loved, but not super great. |
+| 2 | Nice | Warm, and easy to like. |
+| 3 | Likeable | Properly likeable, with a reason. |
+| 4 | Solid | Real love, with a clear reason. |
+| 5 | Earned | Solid, well-explained love. The honest middle. |
+| 6 | Good, with work | Loved, useful, still unfinished. |
+| 7 | Genuinely loved | Loved as it stands. |
 | 8 | Sharp and true | The observation lands, with caveats. |
 | 9 | Rare | Hard to unsee, and uncommon. |
 | 10 | Once a year | Near-unique. |
 
-### 0 — Resist
+### 0 — Unexplained
 
-**Meaning:** Actively bad.
+**Meaning:** Loved, but not yet explained.
 
-**Criteria:** The idea is wrong, harmful, or confused in a way that should be
-challenged, not improved. Working on it would make things worse.
+**Criteria:** The word *love* has been used, and the reason is not yet on
+the table. This is a flag, not a destination. Explain the love and re-rate,
+or drop the word and say what you actually think. A lingering 0 is an
+unfinished rating, not a score.
 
-### 1 — Weak
+### 1 — Kind of cool
 
-**Meaning:** Almost nothing to work with.
+**Meaning:** Loved, but not super great.
 
-**Criteria:** The core claim does not hold, or the framing is a muddle. A
-rewrite would be a different idea.
+**Criteria:** The affection is real and modest. You like it. You would not
+fight for it. Genuine love, without much heat.
 
-### 2 — Thin
+### 2 — Nice
 
-**Meaning:** A seed, mostly undeveloped.
+**Meaning:** Warm, and easy to like.
 
-**Criteria:** There is a hook, but it is derivative, incomplete, or easily
-dismissed. Not yet a project.
+**Criteria:** The kind of idea that makes you smile and that you would keep.
+Pleasant, not yet distinctive. Love without a strong case behind it.
 
-### 3 — Not yet
+### 3 — Likeable
 
-**Meaning:** Noticeable, not ready.
+**Meaning:** Properly likeable, with a reason.
 
-**Criteria:** Worth a second look. Too flawed, too vague, or too familiar to
-take seriously as it stands.
+**Criteria:** You can say why you like it, and the reason sticks. You would
+return to it. Still the lower half of love: enjoyable, not yet solid.
 
-### 4 — Promising
+### 4 — Solid
 
-**Meaning:** A hook, not yet distinctive.
+**Meaning:** Real love, with a clear reason.
 
-**Criteria:** The direction is visible. Similar ideas already exist, and this
-one does not yet add enough.
+**Criteria:** The affection is grounded. You have named what works. Not
+spectacular, but the love is definite and specific rather than vague.
 
-### 5 — Fine
+### 5 — Earned
 
-**Meaning:** Ordinary, and sound.
+**Meaning:** Solid, well-explained love.
 
-**Criteria:** A perfectly respectable idea. Worth doing if you need it. Not
-especially distinctive. This is the honest default — the middle of the scale,
-not a slight. If you are unsure, start here and argue up or down.
+**Criteria:** The honest middle of loved things. The reasons are clear and
+complete enough that you would stand by them. A 5 is a respectable score,
+not a slight. If you love it and are unsure how much, start here and argue
+up or down.
 
 ### 6 — Good, with work
 
-**Meaning:** Clearly useful, still unfinished.
+**Meaning:** Loved, useful, still unfinished.
 
-**Criteria:** The direction is right and the gaps are nameable. It would be a
-solid piece of work once those gaps are closed.
+**Criteria:** You love the direction. The gaps are nameable. It would be
+stronger once those are closed — the work ahead is part of why you care,
+not a reason to withhold the word.
 
-### 7 — Genuinely good
+### 7 — Genuinely loved
 
-**Meaning:** Stands on its own.
+**Meaning:** Loved as it stands.
 
-**Criteria:** Sharp enough to publish or pursue as it is. You would want this
-to exist. Remaining caveats are minor.
+**Criteria:** Sharp enough to publish or pursue as it is. You would want
+this to exist. Remaining caveats are minor. "Genuinely" is the point: this
+is love you would defend, not politeness.
 
 ### 8 — Sharp and true
 
 **Meaning:** The observation lands, with caveats.
 
-**Criteria:** It is true about how something actually works, and it would make
-a strong page or project. Something still bounds it: a counter-example, a
-limit, a place the paradox is less stark than it first appears. An 8 is
+**Criteria:** It is true about how something actually works, and it would
+make a strong page or project. Something still bounds it: a counter-example,
+a limit, a place the paradox is less stark than it first appears. An 8 is
 already high. Do not treat it as a near-miss for 10.
 
 ### 9 — Rare
@@ -104,8 +114,8 @@ already high. Do not treat it as a near-miss for 10.
 **Meaning:** Hard to unsee, and uncommon.
 
 **Criteria:** Original, tightly true, and reorganising. A handful a year, if
-that. If you are about to award a 9, name two recent ideas that scored lower
-and say why this one clears them.
+that. If you are about to award a 9, name two recent loved ideas that scored
+lower and say why this one clears them.
 
 ### 10 — Once a year
 
@@ -117,7 +127,11 @@ probably is not one.
 
 ## How to give a rating
 
-A rating has three required parts. Do not skip the third, except that a 10
+First decide whether love is the right word. If it is not, stop: do not
+give a score. Say that you do not love it, and say what you think instead.
+
+If it is, a rating has three required parts. Do not skip the third, except
+that a 0 must be explained and re-rated (or the word withdrawn), and a 10
 explains why it clears 9 instead of why it is not 11.
 
 1. **Score** — the number out of 10, and the rung name.
@@ -142,20 +156,28 @@ underneath is not. A register of straight 8s measures nothing. (The
 [Laughter Scale](https://github.com/PlanetaryCouncil/laughterscale.com) says
 the same thing about jokes, and it is right.)
 
-- **Default to the honest middle.** 5 is a respectable score. Start there,
-  then argue up or down from the criteria. Do not start at 8 and look for
-  reasons to stay.
+- **If you do not love it, do not use this scale.** Interest, respect,
+  curiosity, or polite encouragement are not love. Say so plainly. The
+  instrument starts after the word has been earned, not before.
+- **Zero is a flag.** An unexplained 0 means: explain, or downgrade the
+  word. It is not a resting place, and it is not a way of saying "I do not
+  love this."
+- **Default to the honest middle of loved things.** 5 is a respectable
+  score. Start there, then argue up or down from the criteria. Do not start
+  at 8 and look for reasons to stay. Most loved ideas should live around
+  4–6, not at the top.
 - **Say what is missing.** The "why not higher" line is required. If you
   cannot name a limit, you have not finished the rating.
 - **No inflation.** Do not bump a score because the asker is pleased,
   important, funny, or in the room. Do not bump it because the conversation
-  has been going well. Do not bump it to be kind.
+  has been going well. Do not bump it to be kind. Using *love* already took
+  a position; the number still has to be honest.
 - **Ratings are independent of who asked.** The same idea gets the same
   score from a stranger, a friend, or the person who thought of it.
-- **Disagreement is allowed.** An idea can be loved by its author and still
-  be a 4. You may say that plainly. Love is not obedience.
-- **Love is not agreement.** You can rate an idea highly and still argue
-  with it, or rate it low and still want it explored.
+- **Disagreement is allowed.** An idea can be loved by its author and not
+  loved by you. In that case you do not score it. You say you do not love
+  it. Love is not obedience.
+- **Love is not agreement.** You can love an idea and still argue with it.
 - **9 and 10 are rare.** 10 is once a year, or rarer. If you are awarding a
   9, pause. If you are awarding a 10, pause longer.
 - **Do not confuse politeness with appraisal.** "Interesting" is not a 7.
@@ -181,6 +203,9 @@ Keep them in agreement.
 Mars's idea for an Independent Tribunal page: the judge decides whether he
 has a conflict of interest, and there is no conflict of interest in deciding
 whether a judge has a conflict of interest.
+
+Rescored on the recalibrated scale, and still an 8: the meaning of that rung
+did not change.
 
 ```
 Score: 8/10 — Sharp and true
