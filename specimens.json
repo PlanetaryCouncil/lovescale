@@ -1,0 +1,25 @@
+{
+  "name": "The Love Scale",
+  "range": {
+    "min": 0,
+    "max": 10
+  },
+  "sister": {
+    "name": "The Laughter Scale",
+    "repo": "https://github.com/PlanetaryCouncil/laughterscale.com",
+    "url": "https://laughterscale.com"
+  },
+  "specimens": [
+    {
+      "id": "2026-11-29-recusal-paradox",
+      "date": "2026-11-29",
+      "title": "The recusal paradox",
+      "context": "Mars's idea for an Independent Tribunal page: the judge decides whether he has a conflict of interest, and there is no conflict of interest in deciding whether a judge has a conflict of interest.",
+      "score": 8,
+      "rung": "Sharp and true",
+      "reason": "A sharp, true observation about English recusal practice — the challenged judge decides the application, per Locabail-style practice — that makes a strong page.",
+      "notHigherBecause": "Appeal courts review the decision, and some systems (for example Germany) have another judge decide, so the paradox is real but bounded.",
+      "file": "specimens/2026-11-29-recusal-paradox.md"
+    }
+  ]
+}
