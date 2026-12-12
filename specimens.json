@@ -80,6 +80,21 @@
       "notHigherBecause": "Appeal courts review the decision, and some systems (for example Germany) have another judge decide, so the paradox is real but bounded.",
       "file": "specimens/2026-11-29-recusal-paradox.md",
       "note": "Rescored on the recalibrated scale; remains 8, because the meaning of that rung did not change."
+    },
+    {
+      "id": "2026-12-12-love-the-energy",
+      "date": "2026-12-12",
+      "dateNote": "Date logged; the date of the original exchange is not recorded.",
+      "title": "Love the energy",
+      "kind": "audit",
+      "speaker": "Gemini",
+      "context": "Asked about friendly societies, community land trusts and CIC regulation, the asker said \"I love the friendly society. This name is hilarious\". Gemini opened with \"Love the energy\".",
+      "score": -1,
+      "rung": "Does not belong",
+      "reason": "The love was aimed at the person (\"the energy\"), not at an idea, and no reason was ever given; it is a rapport opener, not an appraisal.",
+      "notHigherBecause": "A 0 is unexplained love for an idea, waiting to be explained. This was never love for the idea, and the reply moved straight on without returning to it.",
+      "file": "specimens/2026-12-12-love-the-energy.md",
+      "note": "The asker's love targeted the name; Gemini's targeted the asker. Possible causes (untested): echo of the asker's own 'love', or mirroring of a high-energy register."
     }
   ],
   "specialMarks": [

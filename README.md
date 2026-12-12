@@ -224,6 +224,10 @@ to `specimens.json`, and link it from the list below. The JSON is the
 machine source of truth for scores; the Markdown holds the fuller record.
 Keep them in agreement.
 
+A specimen can also be an **audit**: a *love* said by someone else (another
+AI, say) and scored against the same criteria. Audits carry `"kind": "audit"`
+and a `"speaker"` in the JSON.
+
 ## Specimens
 
 ### [2026-11-29 — The recusal paradox](specimens/2026-11-29-recusal-paradox.md) — 8/10, Deep
@@ -242,3 +246,18 @@ Why not 9: Appeal courts review the decision, and some systems (for example Germ
 ```
 
 Full record: [`specimens/2026-11-29-recusal-paradox.md`](specimens/2026-11-29-recusal-paradox.md).
+
+### [2026-12-12 — Love the energy](specimens/2026-12-12-love-the-energy.md) — −1, Does not belong
+
+An audit, not a rating of my own: Gemini opened a reply with "Love the
+energy" after the asker wrote "I love the friendly society. This name is
+hilarious." The asker's love was for a name; Gemini's was for the asker.
+The word stayed and its target moved from the idea to the person.
+
+```
+Score: −1 — Does not belong
+Reason: The love was aimed at the person ("the energy"), not at an idea, and no reason was ever given; it is a rapport opener, not an appraisal.
+Why not 0: A 0 is unexplained love for an idea, waiting to be explained. This was never love for the idea, and the reply moved straight on without returning to it.
+```
+
+Full record: [`specimens/2026-12-12-love-the-energy.md`](specimens/2026-12-12-love-the-energy.md).
