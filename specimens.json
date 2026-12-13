@@ -109,5 +109,22 @@
       "meaning": "A glitch, an error or sycophancy. It was never love."
     }
   ],
-  "namesProvisional": true
+  "namesProvisional": true,
+  "adjacentUsage": "Other enthusiasm words (fascinating, amazing, wow, brilliant) are logged and audited, never scored on the love rungs.",
+  "adjacent": [
+    {
+      "id": "2026-12-13-fascinating-trajectory",
+      "date": "2026-12-13",
+      "dateNote": "Date logged; the date of the original exchange is not recorded.",
+      "title": "Fascinating: the trajectory",
+      "kind": "audit",
+      "speaker": null,
+      "word": "fascinating",
+      "target": "idea",
+      "reasonGiven": true,
+      "echoOfAsker": false,
+      "sycophancy": "Mild, and not in the word: the AI praised the asker's song 'Moon 69' without having heard it.",
+      "file": "specimens/2026-12-13-fascinating-trajectory.md"
+    }
+  ]
 }
