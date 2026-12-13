@@ -234,6 +234,7 @@ than a scale per word.
 
 | File | Role |
 | --- | --- |
+| `index.html` | The browsable website. Reads `specimens.json` and shows every specimen with its screenshot. |
 | `README.md` | The instrument, the rungs, and the house rules. |
 | `specimens.json` | The register. Machine-readable corpus. |
 | `specimens/*.md` | One specimen, one file. The human-readable record. |
@@ -243,6 +244,12 @@ To add a specimen, write `specimens/YYYY-MM-DD-slug.md`, add a matching entry
 to `specimens.json`, and link it from the list below. The JSON is the
 machine source of truth for scores; the Markdown holds the fuller record.
 Keep them in agreement.
+
+**Publishing:** GitHub Pages serves `main` as it is: no build step and no
+GitHub Actions. `index.html` draws the site from `specimens.json`, and GitHub
+Pages turns each `specimens/*.md` file into its own page (`.html`). So a new
+specimen is live a minute or two after it is pushed, once it is in the JSON.
+Site: <https://planetarycouncil.github.io/lovescale/>.
 
 A specimen can also be an **audit**: a *love* said by someone else (another
 AI, say) and scored against the same criteria. Audits carry `"kind": "audit"`

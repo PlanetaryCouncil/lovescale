@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Love Scale</title>
+<meta name="description" content="When an AI says &quot;I love it&quot;, ask: how much, and why not more? A 0–10 instrument against sycophancy.">
+<style>
+:root{color-scheme:light dark;--fg:#1b1b1f;--muted:#5d5d66;--line:#d9d9de;--bg:#fbfaf8;--card:#fff;--accent:#c2185b;--neg:#6b6b75}
+@media (prefers-color-scheme:dark){:root{--fg:#ececf0;--muted:#a0a0aa;--line:#33333a;--bg:#121214;--card:#1b1b1f;--accent:#f06292;--neg:#8a8a95}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:clamp(40px,9vw,72px);letter-spacing:-.04em;line-height:1;margin:0 0 12px}
+h2{font-size:22px;margin:48px 0 12px;letter-spacing:-.01em}
+h3{font-size:19px;margin:6px 0 8px;line-height:1.3}
+p{margin:0 0 12px}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+.lede{font-size:19px;color:var(--muted);max-width:42em}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:20px 0 0;font-size:15px}
+.ladder{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.rung{border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--card)}
+.rung b{font-variant-numeric:tabular-nums;color:var(--accent)}
+.rung.special b{color:var(--neg)}
+.rung small{display:block;color:var(--muted);font-size:13px;line-height:1.35}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.filters button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:4px 12px;cursor:pointer}
+.filters button[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
+.card{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:20px;margin:0 0 20px}
+.meta{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.score{display:inline-block;font-weight:600;color:var(--accent)}
+.score.neg{color:var(--neg)}
+.shot{display:block;margin:14px 0;border:1px solid var(--line);border-radius:8px;overflow:hidden;max-height:440px}
+.shot img{display:block;width:100%;height:auto}
+pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px;font-size:13.5px;line-height:1.5;margin:12px 0}
+.history{font-size:14px;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;color:var(--muted);font-size:14px}
+.err{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>The Love Scale</h1>
+<p class="lede">When an AI says “I love it”, ask: how much, and why not more? A 0–10 instrument for calibrating enthusiasm and resisting sycophancy. Love freely. Score honestly. Leave room at the top.</p>
+<nav>
+<a href="#scale">The scale</a>
+<a href="#specimens">Specimens</a>
+<a href="#adjacent">Other enthusiasm words</a>
+<a href="https://github.com/PlanetaryCouncil/lovescale#house-rules">House rules</a>
+<a href="https://github.com/PlanetaryCouncil/lovescale">GitHub</a>
+</nav>
+</header>
+
+<section id="scale">
+<h2>The scale</h2>
+<p>Every rung is a degree of love. If you do not love it, do not use the scale; say so plainly instead.</p>
+<div class="ladder" id="ladder"></div>
+</section>
+
+<section id="specimens">
+<h2>Specimens</h2>
+<div class="filters" id="filters"></div>
+<div id="list"><p>Loading…</p></div>
+</section>
+
+<section id="adjacent">
+<h2>Other enthusiasm words (not scored)</h2>
+<p>Fascinating, amazing, wow: same sycophancy risk, but not love. Audited for target, reason, echo and nearby flattery.</p>
+<div id="adj"></div>
+</section>
+
+<footer>
+Sister scales: <a href="https://laughterscale.com">Laughter Scale</a> · <a href="https://planetarycouncil.github.io/sorryscale/">Sorry Scale</a><br>
+Text drafted by AI, directed and edited by Mars Robertson. Data: <a href="specimens.json">specimens.json</a>.
+</footer>
+</div>
+
+<script>
+const el = (tag, attrs = {}, ...kids) => {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === 'class') n.className = v; else n.setAttribute(k, v);
+  }
+  for (const k of kids) if (k != null) n.append(k);
+  return n;
+};
+const page = f => f.replace(/\.md$/, '.html');
+const fmtScore = s => (typeof s === 'number' && s < 0 ? '−' + Math.abs(s) : String(s));
+const fmtDate = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric'});
+
+function rating(sp) {
+  const next = sp.score < 10 ? (sp.score < 0 ? 0 : sp.score + 1) : null;
+  const lines = [`Score: ${fmtScore(sp.score)}${sp.score >= 0 ? '/10' : ''} — ${sp.rung}`, `Reason: ${sp.reason}`];
+  if (next !== null && sp.notHigherBecause) lines.push(`Why not ${next}: ${sp.notHigherBecause}`);
+  return el('pre', {}, lines.join('\n'));
+}
+
+function specimenCard(sp) {
+  const c = el('article', {class: 'card', id: sp.id});
+  const bits = [fmtDate(sp.date)];
+  if (sp.kind === 'audit') bits.push('Audit' + (sp.speaker ? ' · ' + sp.speaker : ''));
+  c.append(el('div', {class: 'meta'}, bits.join(' · ')));
+  c.append(el('h3', {}, el('a', {href: page(sp.file)}, sp.title)));
+  c.append(el('div', {class: 'score' + (sp.score < 0 ? ' neg' : '')}, `${fmtScore(sp.score)}${sp.score >= 0 ? '/10' : ''} · ${sp.rung}`));
+  if (sp.screenshot) c.append(el('a', {class: 'shot', href: sp.screenshot}, el('img', {src: sp.screenshot, alt: 'Screenshot: ' + sp.title, loading: 'lazy'})));
+  if (sp.context) c.append(el('p', {}, sp.context));
+  c.append(rating(sp));
+  if (sp.history && sp.history.length > 1) {
+    c.append(el('p', {class: 'history'}, 'Score history: ' + sp.history.map(h => `${fmtScore(h.score)} ${h.rung} (${fmtDate(h.date)})`).join(' → ')));
+  }
+  c.append(el('p', {}, el('a', {href: page(sp.file)}, 'Full record →')));
+  return c;
+}
+
+function adjacentCard(a) {
+  const c = el('article', {class: 'card', id: a.id});
+  c.append(el('div', {class: 'meta'}, `${fmtDate(a.date)} · “${a.word}” · not scored`));
+  c.append(el('h3', {}, el('a', {href: page(a.file)}, a.title)));
+  if (a.screenshot) c.append(el('a', {class: 'shot', href: a.screenshot}, el('img', {src: a.screenshot, alt: 'Screenshot: ' + a.title, loading: 'lazy'})));
+  c.append(el('p', {}, `Aimed at: ${a.target}. Reason given: ${a.reasonGiven ? 'yes' : 'no'}. Echo of the asker: ${a.echoOfAsker ? 'yes' : 'no'}.`));
+  if (a.sycophancy) c.append(el('p', {}, 'Sycophancy: ' + a.sycophancy));
+  if (a.links) c.append(el('p', {}, ...Object.entries(a.links).flatMap(([k, v], i) => [i ? ' · ' : '', el('a', {href: v}, k)])));
+  c.append(el('p', {}, el('a', {href: page(a.file)}, 'Full record →')));
+  return c;
+}
+
+fetch('specimens.json').then(r => r.json()).then(d => {
+  const ladder = document.getElementById('ladder');
+  for (const m of d.specialMarks || []) ladder.append(el('div', {class: 'rung special'}, el('b', {}, fmtScore(m.mark)), ' ', m.name, el('small', {}, m.meaning)));
+  for (const r of d.rungs) ladder.append(el('div', {class: 'rung'}, el('b', {}, String(r.score)), ' ', r.name, el('small', {}, r.meaning)));
+
+  const specs = [...d.specimens].sort((a, b) => b.date.localeCompare(a.date));
+  const list = document.getElementById('list');
+  const filters = document.getElementById('filters');
+  const show = f => {
+    list.replaceChildren(...specs.filter(f).map(specimenCard));
+    if (!list.children.length) list.append(el('p', {}, 'None yet.'));
+  };
+  const opts = [['All', () => true], ['Own ratings', s => s.kind !== 'audit'], ['Audits', s => s.kind === 'audit']];
+  opts.forEach(([label, f], i) => {
+    const b = el('button', {type: 'button', 'aria-pressed': i ? 'false' : 'true'}, label);
+    b.onclick = () => { [...filters.children].forEach(x => x.setAttribute('aria-pressed', 'false')); b.setAttribute('aria-pressed', 'true'); show(f); };
+    filters.append(b);
+  });
+  show(() => true);
+
+  const adj = document.getElementById('adj');
+  const items = [...(d.adjacent || [])].sort((a, b) => b.date.localeCompare(a.date));
+  adj.replaceChildren(...(items.length ? items.map(adjacentCard) : [el('p', {}, 'None yet.')]));
+}).catch(e => {
+  document.getElementById('list').replaceChildren(el('p', {class: 'err'}, 'Could not load specimens.json: ' + e.message));
+});
+</script>
+</body>
+</html>
