@@ -8,7 +8,8 @@
   the rater. This is the first specimen of that kind.
 - **Note:** First scored −1 (Does not belong), then rescored to 2 the next
   day after the asker challenged it. The −1 was the rater's error, kept here
-  on the record. See [Rescoring](#rescoring-from-1-to-2).
+  on the record. See [Rescoring](#rescoring-from-1-to-2). The misrating is itself a
+  [Sorry Scale specimen](https://github.com/PlanetaryCouncil/sorryscale/blob/main/specimens/002-love-the-energy-misrating.md).
 
 ![Screenshot: the asker's message and Gemini's reply, opening "Love the energy"](img/2026-12-12-love-the-energy.webp)
 
