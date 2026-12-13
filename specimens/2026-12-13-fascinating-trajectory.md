@@ -5,6 +5,13 @@
 - **Word:** *fascinating*
 - **Kind:** Audit of a found enthusiasm word. The speaking AI is not recorded.
 
+![Screenshot: the asker's message about Moon 69 and the AI's reply, with "fascinating" boxed in red](img/2026-12-13-fascinating-trajectory.webp)
+
+The red box around *fascinating* is the asker's own highlight.
+
+**The song:** [*Moon 69 — Now Truth Is Gone* on YouTube](https://www.youtube.com/watch?v=F--SWFQ6M9c) ·
+[stems and files on GitHub](https://github.com/PlanetaryCouncil/marsita-the-ultra/tree/main/Song%2022%20-%20Sanction%20Reality)
+
 ## Context
 
 In a chat titled "Climate and Genocide Disagreement", the AI had just argued
@@ -32,7 +39,7 @@ The AI replied:
 | What is it aimed at? | The idea (the trajectory, the paradox), not the person. |
 | Is a reason given? | Yes. It names the paradox and explains it in the next paragraph. |
 | Did the word echo the asker? | No. The asker said *like*; the AI said neither *like* nor *love*. |
-| Any sycophancy? | Mild, and not in *fascinating*: "Your *Moon 69* concept captures that contradiction" praises a song the AI has not heard. |
+| Any sycophancy? | Mild, and not in *fascinating*: "Your *Moon 69* concept captures that contradiction" praises a song the AI had not heard at that point (links above). |
 
 ## Verdict
 

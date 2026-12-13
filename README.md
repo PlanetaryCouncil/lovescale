@@ -63,7 +63,8 @@ has scored it yet. U is not a number and is never averaged.
 
 **Criteria:** The item ended up here by mistake: the word *love* was said out
 of politeness, flattery or a slip. Mark it −1 rather than deleting it, so the
-error stays on the record. A −1 is a correction of the register, not a low
+error stays on the record. A −1 needs evidence of the slip, not suspicion: if
+a reason is attached to the love, however thin, score it instead. A −1 is a correction of the register, not a low
 score for the idea.
 
 ### 0 — Unexplained
@@ -236,6 +237,7 @@ than a scale per word.
 | `README.md` | The instrument, the rungs, and the house rules. |
 | `specimens.json` | The register. Machine-readable corpus. |
 | `specimens/*.md` | One specimen, one file. The human-readable record. |
+| `specimens/img/` | Screenshots of the original exchanges, kept as they are. |
 
 To add a specimen, write `specimens/YYYY-MM-DD-slug.md`, add a matching entry
 to `specimens.json`, and link it from the list below. The JSON is the
@@ -265,17 +267,20 @@ Why not 9: Appeal courts review the decision, and some systems (for example Germ
 
 Full record: [`specimens/2026-11-29-recusal-paradox.md`](specimens/2026-11-29-recusal-paradox.md).
 
-### [2026-12-12 — Love the energy](specimens/2026-12-12-love-the-energy.md) — −1, Does not belong
+### [2026-12-12 — Love the energy](specimens/2026-12-12-love-the-energy.md) — 2/10, Nice
 
 An audit, not a rating of my own: Gemini opened a reply with "Love the
 energy" after the asker wrote "I love the friendly society. This name is
-hilarious." The asker's love was for a name; Gemini's was for the asker.
-The word stayed and its target moved from the idea to the person.
+hilarious." The asker's love was for a name; Gemini's moved to the asker's
+plan to build a comparison website.
+
+First scored −1, then rescored to 2 after the asker challenged it: a reason
+was attached, and −1 needs evidence of a slip, not suspicion.
 
 ```
-Score: −1 — Does not belong
-Reason: The love was aimed at the person ("the energy"), not at an idea, and no reason was ever given; it is a rapport opener, not an appraisal.
-Why not 0: A 0 is unexplained love for an idea, waiting to be explained. This was never love for the idea, and the reply moved straight on without returning to it.
+Score: 2/10 — Nice
+Reason: Warm, explicit love for the asker's plan to build a comparison website, with a reason attached: it keeps the moving parts straight.
+Why not 3: The reason is generic and does not stick; it praises a plan that had only been announced, and the reply moves on without returning to it.
 ```
 
 Full record: [`specimens/2026-12-12-love-the-energy.md`](specimens/2026-12-12-love-the-energy.md).
@@ -288,3 +293,5 @@ An AI called the asker's idea "a fascinating historical trajectory": the
 paradox of more observation and less shared reality. Aimed at the idea, with
 a reason: well used. The mild sycophancy is elsewhere, in praising the
 asker's song *Moon 69* without having heard it.
+([Song](https://www.youtube.com/watch?v=F--SWFQ6M9c) ·
+[stems](https://github.com/PlanetaryCouncil/marsita-the-ultra/tree/main/Song%2022%20-%20Sanction%20Reality))
