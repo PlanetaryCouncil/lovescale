@@ -19,6 +19,8 @@ hard to reach.
 
 Love freely. Score honestly. Leave room at the top.
 
+*Text drafted by AI, directed and edited by Mars Robertson.*
+
 ## The scale
 
 Each rung has a short name, a one-line meaning, and the criteria for awarding
@@ -223,8 +225,9 @@ audited with the same questions:
 3. **Echo:** did the word mirror something the asker said?
 4. **Sycophancy:** is there flattery nearby, even if the word itself is fine?
 
-This keeps one repo for now. If adjacent words grow into their own
-instrument, they can move out later.
+Everything stays in this repo: love, adjacent words, and any other good
+references worth collecting. One place is easier to manage and to search
+than a scale per word.
 
 ## Structure
 
