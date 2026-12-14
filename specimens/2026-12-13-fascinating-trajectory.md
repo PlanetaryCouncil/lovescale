@@ -45,7 +45,8 @@ The AI replied:
 
 A well-aimed enthusiasm word: right target, reason given. Compare
 [Love the energy](2026-12-12-love-the-energy.md), where the word was aimed at
-the person and no reason followed. The weak spot here is the closing
+the person and the reason that followed was thin (rescored from −1 to 2 for
+that reason). The weak spot here is the closing
 compliment, not the opener.
 
 A note on the asker's premise: "the more data we have, the more we disagree"

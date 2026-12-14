@@ -302,3 +302,11 @@ a reason: well used. The mild sycophancy is elsewhere, in praising the
 asker's song *Moon 69* without having heard it.
 ([Song](https://www.youtube.com/watch?v=F--SWFQ6M9c) ·
 [stems](https://github.com/PlanetaryCouncil/marsita-the-ultra/tree/main/Song%2022%20-%20Sanction%20Reality))
+
+### [2026-12-14 — Fascinating: the distinction](specimens/2026-12-14-fascinating-distinction.md) — *fascinating*, out of scope
+
+An AI called a question about statehood and armed force "a fascinating
+distinction". Aimed at the idea, with a reason, but primed: the asker had
+just said "I love getting my mind blown". Challenged, the AI audited itself
+("conversational mirroring"), rewrote the opener with "zero flattery", then
+caught itself calling something interesting again.

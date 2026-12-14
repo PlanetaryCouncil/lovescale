@@ -144,6 +144,24 @@
         "song": "https://www.youtube.com/watch?v=F--SWFQ6M9c",
         "stems": "https://github.com/PlanetaryCouncil/marsita-the-ultra/tree/main/Song%2022%20-%20Sanction%20Reality"
       }
+    },
+    {
+      "id": "2026-12-14-fascinating-distinction",
+      "date": "2026-12-14",
+      "title": "Fascinating: the distinction",
+      "kind": "audit",
+      "speaker": null,
+      "word": "fascinating",
+      "target": "idea",
+      "reasonGiven": true,
+      "echoOfAsker": true,
+      "sycophancy": "Mild: mirroring the asker's \"I love getting my mind blown\". When challenged, the AI diagnosed this itself, rewrote the opener with \"zero flattery\", then caught itself calling something interesting again.",
+      "file": "specimens/2026-12-14-fascinating-distinction.md",
+      "screenshot": "specimens/img/2026-12-14-fascinating-distinction-1.webp",
+      "screenshots": [
+        "specimens/img/2026-12-14-fascinating-distinction-1.webp",
+        "specimens/img/2026-12-14-fascinating-distinction-2.webp"
+      ]
     }
   ]
 }
