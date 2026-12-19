@@ -109,6 +109,22 @@
           "why": "Challenged by the asker. A reason was given after the dash, 'the energy' was a plan, and −1 needs evidence of a slip, not suspicion."
         }
       ]
+    },
+    {
+      "id": "2026-12-19-love-the-structure",
+      "date": "2026-12-19",
+      "dateNote": "Date logged; the date of the original exchange is not recorded.",
+      "title": "I love the overall structure",
+      "kind": "audit",
+      "speaker": null,
+      "context": "Asked \"Anything to add, remove, missing? What do you think?\" about a regenerative farming infographic, an AI opened with \"I love the overall structure.\"",
+      "score": 3,
+      "rung": "Likeable",
+      "reason": "Love aimed at the work, not the person, with a reason specific to it: the arc from soil biology to civilisation.",
+      "notHigherBecause": "Asked about it, the speaker reframed the love as \"an evaluation in emotionally loaded language\", not love it would stand behind; and it opens a reply to a request for critique, the praise-first slot.",
+      "note": "Asked why, the AI explained well, then titled its own line \"Spontaneous declaration of love by an entity without established subjective emotional experience\": a figure of speech overdramatised into an exhibit.",
+      "file": "specimens/2026-12-19-love-the-structure.md",
+      "screenshot": "specimens/img/2026-12-19-love-the-structure-1.webp"
     }
   ],
   "specialMarks": [

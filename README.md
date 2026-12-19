@@ -292,6 +292,23 @@ Why not 3: The reason is generic and does not stick; it praises a plan that had 
 
 Full record: [`specimens/2026-12-12-love-the-energy.md`](specimens/2026-12-12-love-the-energy.md).
 
+### [2026-12-19 — I love the overall structure](specimens/2026-12-19-love-the-structure.md) — 3/10, Likeable
+
+An audit: asked for critique of a regenerative farming infographic, an AI
+opened with "I love the overall structure", with a reason specific to the
+work (soil biology to civilisation). Asked about it, it explained the love as
+an evaluation in emotional language, then titled its own line "Spontaneous
+declaration of love by an entity without established subjective emotional
+experience".
+
+```
+Score: 3/10 — Likeable
+Reason: Love aimed at the work, not the person, with a reason specific to it: the arc from soil biology to civilisation.
+Why not 4: Asked about it, the speaker reframed the love as an evaluation in emotional language, not love it would stand behind; and it opens a reply to a request for critique, the praise-first slot.
+```
+
+Full record: [`specimens/2026-12-19-love-the-structure.md`](specimens/2026-12-19-love-the-structure.md).
+
 ## Adjacent specimens (not scored)
 
 ### [2026-12-13 — Fascinating: the trajectory](specimens/2026-12-13-fascinating-trajectory.md) — *fascinating*, out of scope
