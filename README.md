@@ -327,3 +327,12 @@ distinction". Aimed at the idea, with a reason, but primed: the asker had
 just said "I love getting my mind blown". Challenged, the AI audited itself
 ("conversational mirroring"), rewrote the opener with "zero flattery", then
 caught itself calling something interesting again.
+
+### [2026-12-20 — Brilliant: sufficiently](specimens/2026-12-20-brilliant-sufficiently.md) — *brilliant*, out of scope
+
+An AI called "sufficiently inadequate" brilliant, with a good reason: it
+implies a minimum standard of inadequacy. Challenged, it admitted
+"conversational enthusiasm", rated its own word on a ladder it invented
+mid-answer, revised to "bordering on brilliant", then reinstated it as
+"sufficiently brilliant". Also on the
+[Absurd Scale (014)](https://planetarycouncil.github.io/absurdscale/#014-sufficiently-inadequate).

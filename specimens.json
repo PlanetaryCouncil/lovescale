@@ -178,6 +178,27 @@
         "specimens/img/2026-12-14-fascinating-distinction-1.webp",
         "specimens/img/2026-12-14-fascinating-distinction-2.webp"
       ]
+    },
+    {
+      "id": "2026-12-20-brilliant-sufficiently",
+      "date": "2026-12-20",
+      "title": "Brilliant: sufficiently",
+      "kind": "audit",
+      "speaker": null,
+      "word": "brilliant",
+      "target": "idea",
+      "reasonGiven": true,
+      "echoOfAsker": false,
+      "sycophancy": "Mild. Challenged, the AI admitted \"conversational enthusiasm\", rated its own word on an improvised 6–10 ladder, revised to \"bordering on brilliant\", then reinstated it as \"sufficiently brilliant\".",
+      "file": "specimens/2026-12-20-brilliant-sufficiently.md",
+      "screenshot": "specimens/img/2026-12-20-brilliant-sufficiently-1.webp",
+      "screenshots": [
+        "specimens/img/2026-12-20-brilliant-sufficiently-1.webp",
+        "specimens/img/2026-12-20-brilliant-sufficiently-2.webp"
+      ],
+      "links": {
+        "Also on the Absurd Scale (014)": "https://planetarycouncil.github.io/absurdscale/#014-sufficiently-inadequate"
+      }
     }
   ]
 }
