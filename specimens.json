@@ -125,6 +125,22 @@
       "note": "Asked why, the AI explained well, then titled its own line \"Spontaneous declaration of love by an entity without established subjective emotional experience\": a figure of speech overdramatised into an exhibit.",
       "file": "specimens/2026-12-19-love-the-structure.md",
       "screenshot": "specimens/img/2026-12-19-love-the-structure-1.webp"
+    },
+    {
+      "id": "2026-12-23-love-that",
+      "date": "2026-12-23",
+      "dateNote": "Date logged; the screenshot says \"Today 1:46 AM\".",
+      "title": "Love that",
+      "kind": "audit",
+      "speaker": "Grok",
+      "context": "Asked to move two items from a website's Propaganda desk to a new \"Courageous reporting\" section, an AI opened with \"Love that\" and shipped it.",
+      "score": 2,
+      "rung": "Nice",
+      "reason": "Love aimed at the idea, not the person, with a real if thin reason: the new split is \"much cleaner\".",
+      "notHigherBecause": "Most of the reason is the asker's own proposal repeated back, and the speaker later withdrew the word: \"nowhere near enough to earn the word 'love.'\"",
+      "note": "Asked what was left after subtracting the obvious, it called its own word \"pure lexical inflation\": a bigger word than the thing has earned.",
+      "file": "specimens/2026-12-23-love-that.md",
+      "screenshot": "specimens/img/2026-12-23-love-that-1.webp"
     }
   ],
   "specialMarks": [
