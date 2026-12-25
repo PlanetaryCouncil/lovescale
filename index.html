@@ -6,8 +6,8 @@
 <title>The Love Scale</title>
 <meta name="description" content="When an AI says &quot;I love it&quot;, ask: how much, and why not more? A 0–10 instrument against sycophancy.">
 <style>
-:root{color-scheme:light dark;--fg:#1b1b1f;--muted:#5d5d66;--line:#d9d9de;--bg:#fbfaf8;--card:#fff;--accent:#c2185b;--neg:#6b6b75}
-@media (prefers-color-scheme:dark){:root{--fg:#ececf0;--muted:#a0a0aa;--line:#33333a;--bg:#121214;--card:#1b1b1f;--accent:#f06292;--neg:#8a8a95}}
+:root{color-scheme:light dark;--fg:#1b1b1f;--muted:#5d5d66;--line:#d9d9de;--bg:#fbfaf8;--card:#fff;--accent:#c2185b;--neg:#6b6b75;--on-love:#fff;--blue:#1f5fa8;--green:#24733f;--amber:#8a5a00;--violet:#6b46b8;--orange:#ad4413;--teal:#0f6f73}
+@media (prefers-color-scheme:dark){:root{--fg:#ececf0;--muted:#a0a0aa;--line:#33333a;--bg:#121214;--card:#1b1b1f;--accent:#f06292;--neg:#8a8a95;--on-love:#1b1b1f;--blue:#7db4f0;--green:#7fcf98;--amber:#e3b45a;--violet:#b9a0f2;--orange:#f3a077;--teal:#74cdd0}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
 .wrap{max-width:880px;margin:0 auto;padding:48px 20px 64px}
@@ -28,6 +28,9 @@ nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:20px 0 0;font-size:15px}
 .filters button[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
 .card{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:20px;margin:0 0 20px}
 .meta{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.tag{display:inline-block;margin:0 8px 0 0;border-radius:999px;padding:2px 11px;font-size:13px;font-weight:600;line-height:1.5;color:var(--c,var(--teal));border:1px solid currentColor}
+.tag.love{background:var(--accent);border-color:var(--accent);color:var(--on-love)}
+.tag.fascinating{--c:var(--blue)}.tag.brilliant{--c:var(--amber)}.tag.hilarious{--c:var(--green)}.tag.striking{--c:var(--violet)}.tag.exciting{--c:var(--orange)}
 .score{display:inline-block;font-weight:600;color:var(--accent)}
 .score.neg{color:var(--neg)}
 .shot{display:block;margin:14px 0;border:1px solid var(--line);border-radius:8px;overflow:hidden;max-height:440px}
@@ -45,8 +48,8 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;color:v
 <p class="lede">When an AI says “I love it”, ask: how much, and why not more? A 0–10 instrument for calibrating enthusiasm and resisting sycophancy. Love freely. Score honestly. Leave room at the top.</p>
 <nav>
 <a href="#scale">The scale</a>
-<a href="#specimens">Specimens</a>
-<a href="#adjacent">Other enthusiasm words</a>
+<a href="#specimens">Love</a>
+<a href="#adjacent">Other words</a>
 <a href="https://github.com/PlanetaryCouncil/lovescale#house-rules">House rules</a>
 <a href="https://github.com/PlanetaryCouncil/lovescale">GitHub</a>
 </nav>
@@ -59,14 +62,14 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;color:v
 </section>
 
 <section id="specimens">
-<h2>Specimens</h2>
+<h2>Love, the actual word</h2>
 <div class="filters" id="filters"></div>
 <div id="list"><p>Loading…</p></div>
 </section>
 
 <section id="adjacent">
-<h2>Other enthusiasm words (not scored)</h2>
-<p>Fascinating, amazing, wow: same sycophancy risk, but not love. Audited for target, reason, echo and nearby flattery.</p>
+<h2>Other enthusiasm words</h2>
+<p>Fascinating, brilliant, hilarious, exciting: every word is welcome. The label shows the word actually used. The 0–10 score stays with love; these are audited for target, reason, echo and nearby flattery.</p>
 <div id="adj"></div>
 </section>
 
@@ -85,6 +88,7 @@ const el = (tag, attrs = {}, ...kids) => {
   for (const k of kids) if (k != null) n.append(k);
   return n;
 };
+const tag = w => el('span', {class: 'tag ' + w.toLowerCase().replace(/[^a-z]+/g, '-')}, w);
 const page = f => f.replace(/\.md$/, '.html');
 const fmtScore = s => (typeof s === 'number' && s < 0 ? '−' + Math.abs(s) : String(s));
 const fmtDate = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric'});
@@ -100,7 +104,7 @@ function specimenCard(sp) {
   const c = el('article', {class: 'card', id: sp.id});
   const bits = [fmtDate(sp.date)];
   if (sp.kind === 'audit') bits.push('Audit' + (sp.speaker ? ' · ' + sp.speaker : ''));
-  c.append(el('div', {class: 'meta'}, bits.join(' · ')));
+  c.append(el('div', {class: 'meta'}, tag('love'), bits.join(' · ')));
   c.append(el('h3', {}, el('a', {href: page(sp.file)}, sp.title)));
   c.append(el('div', {class: 'score' + (sp.score < 0 ? ' neg' : '')}, `${fmtScore(sp.score)}${sp.score >= 0 ? '/10' : ''} · ${sp.rung}`));
   if (sp.screenshot) c.append(el('a', {class: 'shot', href: sp.screenshot}, el('img', {src: sp.screenshot, alt: 'Screenshot: ' + sp.title, loading: 'lazy'})));
@@ -115,10 +119,9 @@ function specimenCard(sp) {
 
 function adjacentCard(a) {
   const c = el('article', {class: 'card', id: a.id});
-  c.append(el('div', {class: 'meta'}, `${fmtDate(a.date)} · “${a.word}” · ${a.ineligible ? 'ineligible' : 'not scored'}`));
+  c.append(el('div', {class: 'meta'}, tag(a.word), fmtDate(a.date) + (a.speaker ? ' · ' + a.speaker : '')));
   c.append(el('h3', {}, el('a', {href: page(a.file)}, a.title)));
   if (a.screenshot) c.append(el('a', {class: 'shot', href: a.screenshot}, el('img', {src: a.screenshot, alt: 'Screenshot: ' + a.title, loading: 'lazy'})));
-  if (a.ineligible) c.append(el('p', {}, 'Ineligible: ' + a.ineligible));
   c.append(el('p', {}, `Aimed at: ${a.target}. Reason given: ${a.reasonGiven ? 'yes' : 'no'}. Echo of the asker: ${a.echoOfAsker ? 'yes' : 'no'}.`));
   if (a.sycophancy) c.append(el('p', {}, 'Sycophancy: ' + a.sycophancy));
   if (a.links) c.append(el('p', {}, ...Object.entries(a.links).flatMap(([k, v], i) => [i ? ' · ' : '', el('a', {href: v}, k)])));

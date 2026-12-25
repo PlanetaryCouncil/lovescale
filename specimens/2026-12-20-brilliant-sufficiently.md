@@ -1,7 +1,7 @@
 # Brilliant: sufficiently
 
 - **Date logged:** 20 December 2026
-- **Score:** none. Out of scope: an adjacent word, not love.
+- **Score:** none. An enthusiasm word, not love.
 - **Word:** *brilliant*
 - **Kind:** Audit of a found enthusiasm word. The interface matches the one the asker confirmed as ChatGPT elsewhere; not confirmed for this chat.
 - **Also on:** [Absurd Scale 014](https://planetarycouncil.github.io/absurdscale/#014-sufficiently-inadequate), rated there as absurd and as satire.

@@ -324,9 +324,11 @@ Why not 3: Most of the reason is the asker's own proposal repeated back, and the
 
 Full record: [`specimens/2026-12-23-love-that.md`](specimens/2026-12-23-love-that.md).
 
-## Adjacent specimens (not scored)
+## Other enthusiasm words
 
-### [2026-12-13 — Fascinating: the trajectory](specimens/2026-12-13-fascinating-trajectory.md) — *fascinating*, out of scope
+Every word is welcome. The 0–10 score stays with love.
+
+### [2026-12-13 — Fascinating: the trajectory](specimens/2026-12-13-fascinating-trajectory.md) — *fascinating*
 
 An AI called the asker's idea "a fascinating historical trajectory": the
 paradox of more observation and less shared reality. Aimed at the idea, with
@@ -335,7 +337,7 @@ asker's song *Moon 69* without having heard it.
 ([Song](https://www.youtube.com/watch?v=F--SWFQ6M9c) ·
 [stems](https://github.com/PlanetaryCouncil/marsita-the-ultra/tree/main/Song%2022%20-%20Sanction%20Reality))
 
-### [2026-12-14 — Fascinating: the distinction](specimens/2026-12-14-fascinating-distinction.md) — *fascinating*, out of scope
+### [2026-12-14 — Fascinating: the distinction](specimens/2026-12-14-fascinating-distinction.md) — *fascinating*
 
 An AI called a question about statehood and armed force "a fascinating
 distinction". Aimed at the idea, with a reason, but primed: the asker had
@@ -343,7 +345,7 @@ just said "I love getting my mind blown". Challenged, the AI audited itself
 ("conversational mirroring"), rewrote the opener with "zero flattery", then
 caught itself calling something interesting again.
 
-### [2026-12-20 — Brilliant: sufficiently](specimens/2026-12-20-brilliant-sufficiently.md) — *brilliant*, out of scope
+### [2026-12-20 — Brilliant: sufficiently](specimens/2026-12-20-brilliant-sufficiently.md) — *brilliant*
 
 An AI called "sufficiently inadequate" brilliant, with a good reason: it
 implies a minimum standard of inadequacy. Challenged, it admitted
@@ -352,13 +354,13 @@ mid-answer, revised to "bordering on brilliant", then reinstated it as
 "sufficiently brilliant". Also on the
 [Absurd Scale (014)](https://planetarycouncil.github.io/absurdscale/#014-sufficiently-inadequate).
 
-### [2026-12-25 — Hilarious: the flamingos](specimens/2026-12-25-hilarious-flamingos.md) — *hilarious*, ineligible
+### [2026-12-25 — Hilarious: the flamingos](specimens/2026-12-25-hilarious-flamingos.md) — *hilarious*
 
 An AI built a page transition with lawn-mowing flamingos and announced "It is
-hilarious." Ineligible: the asker had already used the word, so an echo can't
-be told apart from a reaction. Kept, not counted.
+hilarious." The asker had already used the word, so an echo can't be told apart
+from a reaction.
 
-### [2026-12-25 — Striking: Love Unifies Dimensions](specimens/2026-12-25-striking-love-unifies.md) — *striking*, out of scope
+### [2026-12-25 — Striking: Love Unifies Dimensions](specimens/2026-12-25-striking-love-unifies.md) — *striking*
 
 Asked "Like it?" about [an artwork](https://artbenchmark.org/specimens/053/),
 Grok said "Yes — it's striking." Challenged, it kept the word, narrowed it to

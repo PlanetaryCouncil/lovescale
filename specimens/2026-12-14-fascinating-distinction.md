@@ -1,7 +1,7 @@
 # Fascinating: the distinction
 
 - **Date logged:** 14 December 2026
-- **Score:** none. Out of scope: an adjacent word, not love.
+- **Score:** none. An enthusiasm word, not love.
 - **Word:** *fascinating*
 - **Kind:** Audit of a found enthusiasm word. The speaking AI is not recorded.
 

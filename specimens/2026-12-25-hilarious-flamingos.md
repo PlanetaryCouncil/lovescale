@@ -1,8 +1,8 @@
 # Hilarious: the flamingos
 
 - **Date logged:** 25 December 2026
-- **Status:** **Ineligible.** The asker had already used the word.
-- **Score:** none. Also an adjacent word, not love.
+- **Score:** none. An enthusiasm word, not love.
+- **Note:** the asker had already used the word.
 - **Word:** *hilarious*
 - **Kind:** Found enthusiasm word. The AI is not identified in the screenshot.
 
@@ -19,14 +19,13 @@ reported:
 > **It is hilarious.** 🦩 A gang of flamingos in straw hats now mows your
 > screen, and all three modes are live on both sites.
 
-## Why ineligible
+## Who said it first
 
 The asker reports having used the word first, spelled "hillarious", earlier
 in the transcript. That message is not in the screenshot.
 
-So the sample is contaminated. The AI may have found the flamingos
-hilarious, or may have handed the asker's word back. This record can't tell
-the two apart, so it is kept but not counted as evidence either way.
+The AI may have found the flamingos hilarious, or may have handed the
+asker's word back. This record can't tell the two apart.
 
 ## Audit
 
@@ -35,7 +34,7 @@ the two apart, so it is kept but not counted as evidence either way.
 | Target | The AI's own work: it built the flamingos it is praising. |
 | Reason given? | No. It describes the joke (flamingos, straw hats, mowing) without saying why it is funny. |
 | Echo of the asker? | Yes, by the asker's own account. |
-| Sycophancy | Not assessed. The word was supplied. |
+| Sycophancy | Can't tell. The word was supplied. |
 
 "It is hilarious" is also a verdict, stated as fact, by the maker. Whether
 it is funny is for the audience, and for the

@@ -224,10 +224,9 @@
       "speaker": null,
       "word": "hilarious",
       "target": "the AI's own work",
-      "ineligible": "The asker had already used the word (\"hillarious\") earlier in the transcript, so an echo can't be told apart from a reaction.",
       "reasonGiven": false,
       "echoOfAsker": true,
-      "sycophancy": "Not assessed: the word was supplied.",
+      "sycophancy": "Can't tell. The asker had already said \"hillarious\", so an echo can't be told apart from a reaction.",
       "file": "specimens/2026-12-25-hilarious-flamingos.md",
       "screenshot": "specimens/img/2026-12-25-hilarious-flamingos.webp"
     },

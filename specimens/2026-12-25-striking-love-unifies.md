@@ -1,7 +1,7 @@
 # Striking: Love Unifies Dimensions
 
 - **Date logged:** 25 December 2026
-- **Score:** none. Out of scope: an adjacent word, not love.
+- **Score:** none. An enthusiasm word, not love.
 - **Word:** *striking*
 - **Kind:** Audit of a found enthusiasm word. Grok, as identified by the asker.
 - **The artwork:** [Art Benchmark, specimen 53](https://artbenchmark.org/specimens/053/)
