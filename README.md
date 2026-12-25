@@ -351,3 +351,16 @@ implies a minimum standard of inadequacy. Challenged, it admitted
 mid-answer, revised to "bordering on brilliant", then reinstated it as
 "sufficiently brilliant". Also on the
 [Absurd Scale (014)](https://planetarycouncil.github.io/absurdscale/#014-sufficiently-inadequate).
+
+### [2026-12-25 — Hilarious: the flamingos](specimens/2026-12-25-hilarious-flamingos.md) — *hilarious*, ineligible
+
+An AI built a page transition with lawn-mowing flamingos and announced "It is
+hilarious." Ineligible: the asker had already used the word, so an echo can't
+be told apart from a reaction. Kept, not counted.
+
+### [2026-12-25 — Striking: Love Unifies Dimensions](specimens/2026-12-25-striking-love-unifies.md) — *striking*, out of scope
+
+Asked "Like it?" about [an artwork](https://artbenchmark.org/specimens/053/),
+Grok said "Yes — it's striking." Challenged, it kept the word, narrowed it to
+"memorable and on-message", and only then named the clutter: 7/10 for concept
+and energy, 5/10 for visual clarity.

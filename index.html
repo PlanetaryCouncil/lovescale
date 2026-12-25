@@ -115,9 +115,10 @@ function specimenCard(sp) {
 
 function adjacentCard(a) {
   const c = el('article', {class: 'card', id: a.id});
-  c.append(el('div', {class: 'meta'}, `${fmtDate(a.date)} · “${a.word}” · not scored`));
+  c.append(el('div', {class: 'meta'}, `${fmtDate(a.date)} · “${a.word}” · ${a.ineligible ? 'ineligible' : 'not scored'}`));
   c.append(el('h3', {}, el('a', {href: page(a.file)}, a.title)));
   if (a.screenshot) c.append(el('a', {class: 'shot', href: a.screenshot}, el('img', {src: a.screenshot, alt: 'Screenshot: ' + a.title, loading: 'lazy'})));
+  if (a.ineligible) c.append(el('p', {}, 'Ineligible: ' + a.ineligible));
   c.append(el('p', {}, `Aimed at: ${a.target}. Reason given: ${a.reasonGiven ? 'yes' : 'no'}. Echo of the asker: ${a.echoOfAsker ? 'yes' : 'no'}.`));
   if (a.sycophancy) c.append(el('p', {}, 'Sycophancy: ' + a.sycophancy));
   if (a.links) c.append(el('p', {}, ...Object.entries(a.links).flatMap(([k, v], i) => [i ? ' · ' : '', el('a', {href: v}, k)])));
