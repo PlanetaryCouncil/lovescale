@@ -366,3 +366,10 @@ Asked "Like it?" about [an artwork](https://artbenchmark.org/specimens/053/),
 Grok said "Yes — it's striking." Challenged, it kept the word, narrowed it to
 "memorable and on-message", and only then named the clutter: 7/10 for concept
 and energy, 5/10 for visual clarity.
+
+### [2026-12-28 — Magnificent: the flamingo band](specimens/2026-12-28-magnificent-flamingo-band.md) — *magnificent*
+
+In the middle of a work report, unasked, Claude wrote "The flamingo band is
+magnificent." Questioned, it limited the praise to the pictures, since it
+hadn't heard the song, and corrected the asker about whose idea the feature
+was. Drafted by Claude too, so the auditor has a conflict of interest.
