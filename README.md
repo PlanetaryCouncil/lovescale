@@ -372,7 +372,9 @@ and energy, 5/10 for visual clarity.
 In the middle of a work report, unasked, Claude wrote "The flamingo band is
 magnificent." Questioned, it limited the praise to the pictures, since it
 hadn't heard the song, and corrected the asker about whose idea the feature
-was. Drafted by Claude too, so the auditor has a conflict of interest.
+was. Shown this record, it said the audit was too kind; the page is corrected.
+Drafted by Claude too, so the auditor has a conflict of interest. The
+flamingos are deliberately "ultra kitsch" AI.
 The [song](https://planetarycouncil.org/selfdefence.mp4) is by Marsita the Ultra
 and unreleased: "I don't want to lose my music career over a song." (Contains
 real footage from Gaza.)
