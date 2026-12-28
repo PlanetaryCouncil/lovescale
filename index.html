@@ -33,6 +33,7 @@ nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:20px 0 0;font-size:15px}
 .tag.fascinating{--c:var(--blue)}.tag.brilliant{--c:var(--amber)}.tag.hilarious{--c:var(--green)}.tag.striking{--c:var(--violet)}.tag.exciting{--c:var(--orange)}
 .score{display:inline-block;font-weight:600;color:var(--accent)}
 .score.neg{color:var(--neg)}
+.player{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:8px;margin:14px 0}
 .shot{display:block;margin:14px 0;border:1px solid var(--line);border-radius:8px;overflow:hidden;max-height:440px}
 .shot img{display:block;width:100%;height:auto}
 pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px;font-size:13.5px;line-height:1.5;margin:12px 0}
@@ -121,6 +122,10 @@ function adjacentCard(a) {
   const c = el('article', {class: 'card', id: a.id});
   c.append(el('div', {class: 'meta'}, tag(a.word), fmtDate(a.date) + (a.speaker ? ' · ' + a.speaker : '')));
   c.append(el('h3', {}, el('a', {href: page(a.file)}, a.title)));
+  if (a.video) {
+    c.append(el('video', {class: 'player', controls: '', playsinline: '', preload: 'none', poster: a.video.poster, src: a.video.src}));
+    c.append(el('p', {}, el('b', {}, a.video.caption)), el('p', {class: 'history'}, 'Content warning: ' + a.video.warning));
+  }
   if (a.screenshot) c.append(el('a', {class: 'shot', href: a.screenshot}, el('img', {src: a.screenshot, alt: 'Screenshot: ' + a.title, loading: 'lazy'})));
   c.append(el('p', {}, `Aimed at: ${a.target}. Reason given: ${a.reasonGiven ? 'yes' : 'no'}. Echo of the asker: ${a.echoOfAsker ? 'yes' : 'no'}.`));
   if (a.sycophancy) c.append(el('p', {}, 'Sycophancy: ' + a.sycophancy));

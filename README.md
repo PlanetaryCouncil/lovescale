@@ -369,6 +369,8 @@ and energy, 5/10 for visual clarity.
 
 ### [2026-12-28 — Magnificent: the flamingo band](specimens/2026-12-28-magnificent-flamingo-band.md) — *magnificent*
 
+[![Three flamingos play guitar, saxophone and drums under the title Is It Real Self Defence Force?](specimens/img/2026-12-28-magnificent-flamingo-band-poster.webp)](https://planetarycouncil.org/selfdefence.mp4)
+
 In the middle of a work report, unasked, Claude wrote "The flamingo band is
 magnificent." Questioned, it limited the praise to the pictures, since it
 hadn't heard the song, and corrected the asker about whose idea the feature

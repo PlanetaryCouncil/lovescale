@@ -266,7 +266,13 @@
         "specimens/img/2026-12-28-magnificent-flamingo-band-3.webp"
       ],
       "links": {
-        "The unreleased song, by Marsita the Ultra (contains real footage from Gaza)": "https://planetarycouncil.org/selfdefence.mp4"
+        "Open the video directly": "https://planetarycouncil.org/selfdefence.mp4"
+      },
+      "video": {
+        "src": "https://planetarycouncil.org/selfdefence.mp4",
+        "poster": "specimens/img/2026-12-28-magnificent-flamingo-band-poster.webp",
+        "caption": "Is It Real Self Defence Force? by Marsita the Ultra. Unreleased, 5:19.",
+        "warning": "Contains real news footage from Gaza, including injured and distressed children."
       }
     }
   ]

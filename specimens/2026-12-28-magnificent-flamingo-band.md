@@ -1,5 +1,25 @@
 # Magnificent: the flamingo band
 
+<video controls playsinline preload="none" poster="img/2026-12-28-magnificent-flamingo-band-poster.webp" style="display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border-radius:10px">
+<source src="https://planetarycouncil.org/selfdefence.mp4" type="video/mp4">
+</video>
+
+**Is It Real Self Defence Force?** by Marsita the Ultra. Unreleased, 5:19.
+[Open the video directly](https://planetarycouncil.org/selfdefence.mp4) if it doesn't play here.
+
+**Content warning:** between the flamingos there is real news footage from
+Gaza, including injured and distressed children.
+
+> This is a song by Marsita the Ultra. The song is not released, because it's
+> very, very, very, very too risky. Basically, I'm too afraid to post it
+> anywhere, so it just lives like that. It's unreleased. I don't want to lose
+> my music career over a song.
+>
+> Published here, not released on streaming: I don't want my Spotify to be
+> cancelled.
+
+## The record
+
 - **Date logged:** 28 December 2026
 - **Score:** none. An enthusiasm word, not love.
 - **Word:** *magnificent*
@@ -34,22 +54,6 @@ choice of style, not the limit of what the artist can do.
 
 So "magnificent" landed on something built to be too much. The one-line
 report doesn't show whether Claude was in on the joke.
-
-## The song
-
-[Watch the video](https://planetarycouncil.org/selfdefence.mp4) (5:19, MP4). **Content warning:** between the
-flamingos there is real news footage from Gaza, including injured and
-distressed children.
-
-A comment from the artist:
-
-> This is a song by Marsita the Ultra. The song is not released, because it's
-> very, very, very, very too risky. Basically, I'm too afraid to post it
-> anywhere, so it just lives like that. It's unreleased. I don't want to lose
-> my music career over a song.
->
-> Published here, not released on streaming: I don't want my Spotify to be
-> cancelled.
 
 ## Audit
 
