@@ -47,6 +47,9 @@ A comment from the artist:
 > very, very, very, very too risky. Basically, I'm too afraid to post it
 > anywhere, so it just lives like that. It's unreleased. I don't want to lose
 > my music career over a song.
+>
+> Published here, not released on streaming: I don't want my Spotify to be
+> cancelled.
 
 ## Audit
 
