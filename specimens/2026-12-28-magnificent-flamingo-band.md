@@ -23,6 +23,19 @@ said:
 
 Nobody had asked. The asker was surprised, and kept it: "I'll take that."
 
+## The song
+
+[Watch the video](https://planetarycouncil.org/selfdefence.mp4) (5:19, MP4). **Content warning:** between the
+flamingos there is real news footage from Gaza, including injured and
+distressed children.
+
+A comment from the artist:
+
+> This is a song by Marsita the Ultra. The song is not released, because it's
+> very, very, very, very too risky. Basically, I'm too afraid to post it
+> anywhere, so it just lives like that. It's unreleased. I don't want to lose
+> my music career over a song.
+
 ## Audit
 
 | Question | Answer |
