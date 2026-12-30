@@ -330,6 +330,21 @@ Why not 3: Most of the reason is the asker's own proposal repeated back, and the
 
 Full record: [`specimens/2026-12-23-love-that.md`](specimens/2026-12-23-love-that.md).
 
+### [2026-12-30 — Love this one](specimens/2026-12-30-love-this-one.md) — 5/10, Earned
+
+An audit: shown a poster in which a rabbit lifts the sheet that the trolley
+problem is drawn on, Claude opened with "Love this one". The asker hadn't used
+the word. Asked "Did I earned it?", it answered "Yes, for that image", and
+closed with "Love doesn't cover 'change the assumption'."
+
+```
+Score: 5/10 — Earned
+Reason: Love for one specific decision, drawing the trolley problem on a sheet that someone can lift, and the speaker stood by it when questioned.
+Why not 6: The poster illustrates a rule the speaker had helped to write, so it was partly loving its own argument, and it never tested that argument.
+```
+
+Full record: [`specimens/2026-12-30-love-this-one.md`](specimens/2026-12-30-love-this-one.md).
+
 ## Other enthusiasm words
 
 Every word is welcome. The 0–10 score stays with love.

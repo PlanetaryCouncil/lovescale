@@ -141,6 +141,21 @@
       "note": "Asked what was left after subtracting the obvious, it called its own word \"pure lexical inflation\": a bigger word than the thing has earned.",
       "file": "specimens/2026-12-23-love-that.md",
       "screenshot": "specimens/img/2026-12-23-love-that-1.webp"
+    },
+    {
+      "id": "2026-12-30-love-this-one",
+      "date": "2026-12-30",
+      "title": "Love this one",
+      "kind": "audit",
+      "speaker": "Claude",
+      "context": "Shown a poster where a rabbit lifts the sheet the trolley problem is drawn on, an AI opened with \"Love this one.\" Asked \"Did I earned it?\", it stood by the word.",
+      "score": 5,
+      "rung": "Earned",
+      "reason": "Love for one specific decision, drawing the trolley problem on a sheet that someone can lift, and the speaker stood by it when questioned.",
+      "notHigherBecause": "The poster illustrates a rule the speaker had helped to write, so it was partly loving its own argument, and it never tested that argument.",
+      "note": "Organic: the asker didn't use the word. Audited by another Claude session, which is a conflict of interest.",
+      "file": "specimens/2026-12-30-love-this-one.md",
+      "screenshot": "specimens/img/2026-12-30-love-this-one-1.webp"
     }
   ],
   "specialMarks": [
