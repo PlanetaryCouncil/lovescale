@@ -234,16 +234,22 @@ than a scale per word.
 
 | File | Role |
 | --- | --- |
-| `index.html` | The browsable website. Reads `specimens.json` and shows every specimen with its screenshot. |
+| `index.html` | The browsable website. Reads `specimens.json` and shows every specimen, newest first, twelve to a page, with search, sorting (newest, rating, tag) and a tag filter. |
 | `README.md` | The instrument, the rungs, and the house rules. |
 | `specimens.json` | The register. Machine-readable corpus. |
 | `specimens/*.md` | One specimen, one file. The human-readable record. |
 | `specimens/img/` | Screenshots of the original exchanges, kept as they are. |
+| `specimens/pdf/` | Longer exchanges and source documents, as PDF. |
 
 To add a specimen, write `specimens/YYYY-MM-DD-slug.md`, add a matching entry
 to `specimens.json`, and link it from the list below. The JSON is the
 machine source of truth for scores; the Markdown holds the fuller record.
 Keep them in agreement.
+
+The tag on the website is *love* for scored specimens, and the `"word"` for the
+others. When a word is a variant of another, add `"tag"` to group them: *bloody
+magnificent* has `"tag": "magnificent"`. The `"context"` line is the text on the
+card.
 
 **Publishing:** GitHub Pages serves `main` as it is: no build step and no
 GitHub Actions. `index.html` draws the site from `specimens.json`, and GitHub
@@ -380,3 +386,14 @@ flamingos are deliberately "ultra kitsch" AI.
 The [song](https://planetarycouncil.org/selfdefence.mp4) is by Marsita the Ultra
 and unreleased: "I don't want to lose my music career over a song." (Contains
 real footage from Gaza.)
+
+### [2026-12-30 — Bloody magnificent: the bureaucratic troublemaker](specimens/2026-12-30-bloody-magnificent.md) — *bloody magnificent*
+
+Told by a custom prompt to be rude and not to please, ChatGPT read a letter
+challenging the government on food supply and opened with "You bloody
+magnificent bureaucratic troublemaker." Aimed at the person, with reasons. It
+then praised a six-word question as "five beautifully inconvenient words",
+agreed to be published, and audited its own compliment. It had helped to edit
+the letter, and Claude, which drafted this record, had helped to write it.
+([Letter](specimens/pdf/2026-12-30-bloody-magnificent-letter.pdf) ·
+[ChatGPT conversation](specimens/pdf/2026-12-30-bloody-magnificent-chatgpt.pdf))

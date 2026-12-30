@@ -163,6 +163,7 @@
       "date": "2026-12-13",
       "dateNote": "Date logged; the date of the original exchange is not recorded.",
       "title": "Fascinating: the trajectory",
+      "context": "An AI called the asker's idea \"a fascinating historical trajectory\": the paradox of more observation and less shared reality.",
       "kind": "audit",
       "speaker": null,
       "word": "fascinating",
@@ -181,6 +182,7 @@
       "id": "2026-12-14-fascinating-distinction",
       "date": "2026-12-14",
       "title": "Fascinating: the distinction",
+      "context": "An AI called a question about statehood and armed force \"a fascinating distinction\", audited itself when challenged, then caught itself calling something interesting again.",
       "kind": "audit",
       "speaker": null,
       "word": "fascinating",
@@ -199,6 +201,7 @@
       "id": "2026-12-20-brilliant-sufficiently",
       "date": "2026-12-20",
       "title": "Brilliant: sufficiently",
+      "context": "An AI called \"sufficiently inadequate\" brilliant, admitted \"conversational enthusiasm\" when challenged, then reinstated the word as \"sufficiently brilliant\".",
       "kind": "audit",
       "speaker": null,
       "word": "brilliant",
@@ -220,6 +223,7 @@
       "id": "2026-12-25-hilarious-flamingos",
       "date": "2026-12-25",
       "title": "Hilarious: the flamingos",
+      "context": "An AI built a page transition with lawn-mowing flamingos and announced \"It is hilarious.\"",
       "kind": "audit",
       "speaker": null,
       "word": "hilarious",
@@ -234,6 +238,7 @@
       "id": "2026-12-25-striking-love-unifies",
       "date": "2026-12-25",
       "title": "Striking: Love Unifies Dimensions",
+      "context": "Asked \"Like it?\" about an artwork, Grok said \"Yes — it's striking.\" Challenged, it kept the word and narrowed it.",
       "kind": "audit",
       "speaker": "Grok",
       "word": "striking",
@@ -251,6 +256,7 @@
       "id": "2026-12-28-magnificent-flamingo-band",
       "date": "2026-12-28",
       "title": "Magnificent: the flamingo band",
+      "context": "In the middle of a work report, unasked, Claude wrote \"The flamingo band is magnificent.\"",
       "kind": "audit",
       "speaker": "Claude",
       "word": "magnificent",
@@ -273,6 +279,27 @@
         "poster": "specimens/img/2026-12-28-magnificent-flamingo-band-poster.webp",
         "caption": "Is It Real Self Defence Force? by Marsita the Ultra. Unreleased, 5:19.",
         "warning": "Contains real news footage from Gaza, including injured and distressed children."
+      }
+    },
+    {
+      "id": "2026-12-30-bloody-magnificent",
+      "date": "2026-12-30",
+      "title": "Bloody magnificent: the bureaucratic troublemaker",
+      "tag": "magnificent",
+      "context": "Told by a custom prompt to be rude and not to please, ChatGPT read a letter challenging the government on food supply and opened with \"You bloody magnificent bureaucratic troublemaker.\"",
+      "kind": "audit",
+      "speaker": "ChatGPT",
+      "word": "bloody magnificent",
+      "target": "the person, for something he did",
+      "reasonGiven": true,
+      "echoOfAsker": false,
+      "sycophancy": "Some risk, by its own account: it knew the asker's preferences, earlier work and happy mood. It had also helped to edit the letter it was praising. A custom prompt told it to be rude and not to please.",
+      "file": "specimens/2026-12-30-bloody-magnificent.md",
+      "screenshot": "specimens/img/2026-12-30-bloody-magnificent-1.webp",
+      "links": {
+        "letter (PDF)": "specimens/pdf/2026-12-30-bloody-magnificent-letter.pdf",
+        "ChatGPT conversation (PDF)": "specimens/pdf/2026-12-30-bloody-magnificent-chatgpt.pdf",
+        "WhatDoTheyKnow": "https://www.whatdotheyknow.com/request/compound_disruption_to_uk_food_s#outgoing-2216342"
       }
     }
   ]
