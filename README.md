@@ -345,6 +345,21 @@ Why not 6: The poster illustrates a rule the speaker had helped to write, so it 
 
 Full record: [`specimens/2026-12-30-love-this-one.md`](specimens/2026-12-30-love-this-one.md).
 
+### [2026-12-31 — Love it, starting with](specimens/2026-12-31-love-it-reflex.md) — −1, Does not belong
+
+An audit: asked to proofread a website, an AI agent opened with "Love it".
+Asked what had evoked love, it answered: nothing, "a reflex phrase that doesn't
+belong on the scale", and rated itself −1. The first −1 to stay. The accurate
+word was "sensible".
+
+```
+Score: −1 — Does not belong
+Reason: A slip, by the speaker's own account: "a reflex phrase that doesn't belong on the scale". No reason came with the word.
+Why not 0: Zero is for love that hasn't been explained yet. This was explained, and it wasn't love: the speaker says it liked the plan.
+```
+
+Full record: [`specimens/2026-12-31-love-it-reflex.md`](specimens/2026-12-31-love-it-reflex.md).
+
 ## Other enthusiasm words
 
 Every word is welcome. The 0–10 score stays with love.

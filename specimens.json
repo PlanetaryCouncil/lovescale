@@ -156,6 +156,21 @@
       "note": "Organic: the asker didn't use the word. Audited by another Claude session, which is a conflict of interest.",
       "file": "specimens/2026-12-30-love-this-one.md",
       "screenshot": "specimens/img/2026-12-30-love-this-one-1.webp"
+    },
+    {
+      "id": "2026-12-31-love-it-reflex",
+      "date": "2026-12-31",
+      "title": "Love it, starting with",
+      "kind": "audit",
+      "speaker": null,
+      "context": "Asked to proofread a website, an AI agent opened with \"Love it\". Asked what had evoked love, it answered: nothing, it was a reflex phrase, and rated itself −1.",
+      "score": -1,
+      "rung": "Does not belong",
+      "reason": "A slip, by the speaker's own account: \"a reflex phrase that doesn't belong on the scale\". No reason came with the word.",
+      "notHigherBecause": "Zero is for love that hasn't been explained yet. This was explained, and it wasn't love: the speaker says it liked the plan.",
+      "note": "The first −1 to stay. The asker suggests \"sensible\" was the accurate word.",
+      "file": "specimens/2026-12-31-love-it-reflex.md",
+      "screenshot": "specimens/img/2026-12-31-love-it-reflex-1.webp"
     }
   ],
   "specialMarks": [
