@@ -6,8 +6,8 @@
 <title>The Love Scale</title>
 <meta name="description" content="When an AI says &quot;I love it&quot;, ask: how much, and why not more? A 0–10 instrument against sycophancy.">
 <style>
-:root{color-scheme:light dark;--fg:#1b1b1f;--muted:#5d5d66;--line:#d9d9de;--bg:#fbfaf8;--card:#fff;--accent:#c2185b;--neg:#6b6b75;--on-love:#fff;--blue:#1f5fa8;--green:#24733f;--amber:#8a5a00;--violet:#6b46b8;--orange:#ad4413;--teal:#0f6f73}
-@media (prefers-color-scheme:dark){:root{--fg:#ececf0;--muted:#a0a0aa;--line:#33333a;--bg:#121214;--card:#1b1b1f;--accent:#f06292;--neg:#8a8a95;--on-love:#1b1b1f;--blue:#7db4f0;--green:#7fcf98;--amber:#e3b45a;--violet:#b9a0f2;--orange:#f3a077;--teal:#74cdd0}}
+:root{color-scheme:light dark;--fg:#1b1b1f;--muted:#5d5d66;--line:#d9d9de;--bg:#fbfaf8;--card:#fff;--accent:#c2185b;--neg:#6b6b75;--on-love:#fff;--blue:#1f5fa8;--green:#24733f;--amber:#8a5a00;--violet:#6b46b8;--orange:#ad4413;--teal:#0f6f73;--olive:#5f6b00}
+@media (prefers-color-scheme:dark){:root{--fg:#ececf0;--muted:#a0a0aa;--line:#33333a;--bg:#121214;--card:#1b1b1f;--accent:#f06292;--neg:#8a8a95;--on-love:#1b1b1f;--blue:#7db4f0;--green:#7fcf98;--amber:#e3b45a;--violet:#b9a0f2;--orange:#f3a077;--teal:#74cdd0;--olive:#c3cf5a}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
 .wrap{max-width:880px;margin:0 auto;padding:48px 20px 64px}
@@ -47,7 +47,7 @@ nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:20px 0 0;font-size:15px}
 .meta{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
 .tag{display:inline-block;margin:0 8px 0 0;border-radius:999px;padding:2px 11px;font-size:13px;font-weight:600;line-height:1.5;color:var(--c,var(--teal));border:1px solid currentColor}
 .tag.love{background:var(--accent);border-color:var(--accent);color:var(--on-love)}
-.tag.fascinating{--c:var(--blue)}.tag.brilliant{--c:var(--amber)}.tag.hilarious{--c:var(--green)}.tag.striking{--c:var(--violet)}.tag.exciting{--c:var(--orange)}.tag.magnificent{--c:var(--teal)}
+.tag.fascinating{--c:var(--blue)}.tag.brilliant{--c:var(--amber)}.tag.hilarious{--c:var(--green)}.tag.striking{--c:var(--violet)}.tag.exciting{--c:var(--orange)}.tag.magnificent{--c:var(--teal)}.tag.superb{--c:var(--olive)}
 .score{display:inline-block;font-weight:600;color:var(--accent)}
 .score.neg{color:var(--neg)}
 footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;color:var(--muted);font-size:14px}

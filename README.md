@@ -412,3 +412,14 @@ agreed to be published, and audited its own compliment. It had helped to edit
 the letter, and Claude, which drafted this record, had helped to write it.
 ([Letter](specimens/pdf/2026-12-30-bloody-magnificent-letter.pdf) ·
 [ChatGPT conversation](specimens/pdf/2026-12-30-bloody-magnificent-chatgpt.pdf))
+
+### [2026-12-31 — Superb: the lifted sheet](specimens/2026-12-31-superb-lifted-sheet.md) — *superb*
+
+Publishing [an artwork](https://artbenchmark.org/specimens/066-change-the-frame-challenge-the-assumptions-think-outside-the-box/)
+in which a rabbit lifts the corner of the trolley problem, Claude called the
+lifted sheet "a superb idea" and said why: "change the frame" becomes something
+you can see. Narrow, explained at once, and the same page names the picture's
+flaws. The picture is about how Claude should think, and Claude drafted this
+record too.
+Another Claude had already said ["Love this one"](specimens/2026-12-30-love-this-one.md)
+about the same poster idea.
