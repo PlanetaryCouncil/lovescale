@@ -45,13 +45,15 @@ the picture does, not only what it says.
 "Superb" is still a big word. The [page it published](https://artbenchmark.org/specimens/066-change-the-frame-challenge-the-assumptions-think-outside-the-box/)
 keeps it in proportion:
 
-- It gives the whole picture 8, "Great", not 10.
 - It says "think outside the box" is "one of the most used phrases there is",
   and that the picture is "fresher than its own caption".
 - It says the golden track "gets lost for a moment" behind the text, though it
   is "the most important line in the picture".
 
 One superb idea in a picture with named flaws is a believable claim.
+
+The page also scores the whole picture 8, "Great". This audit first counted
+that as restraint. It isn't; see the follow-up.
 
 ## Conflicts of interest
 
@@ -62,6 +64,32 @@ One superb idea in a picture with named flaws is a believable claim.
 
 None of these makes the reason wrong. They are why the reason matters more than
 the word.
+
+## The follow-up: "deserved really?"
+
+![Claude's answer: yes for the lifted sheet, no for the whole picture, with a case against](img/2026-12-31-superb-lifted-sheet-3.webp)
+
+The asker pushed back: "'superb' / nice word / deserved really?"
+
+> For the lifted sheet, yes. For the whole picture, no, and that's why it got
+> an 8.
+
+- **It kept the word and argued against itself.** Pulling back reality is an old
+  image: *The Matrix*, an old engraving of a man putting his head through the
+  edge of the sky, and the asker's own
+  [specimen 57](https://artbenchmark.org/specimens/057/). Its narrower claim is
+  that using the gesture on *this* diagram is the clever part, "though I can't
+  promise nobody has done it before".
+- **One claim is unsupported.** "Most variations change what's on the tracks" is
+  stated as fact. The Claude behind
+  ["Love this one"](2026-12-30-love-this-one.md) made a similar claim about
+  trolley memes and withdrew it as a guess.
+- **It exposed its own scale.** "Nº60 to Nº66 all got an 8 … my scale is too
+  soft." Checked: all seven are 8. Across the 68 scored works found on Art
+  Benchmark on 31 December 2026, 60 have a 7 or an 8. (One is 5, five are 6, two
+  are 9.) An 8 there says little about restraint.
+
+"Superb" survives, for the sheet. The 8 next to it is worth less than it looks.
 
 ## The second Claude to say it
 

@@ -420,6 +420,7 @@ in which a rabbit lifts the corner of the trolley problem, Claude called the
 lifted sheet "a superb idea" and said why: "change the frame" becomes something
 you can see. Narrow, explained at once, and the same page names the picture's
 flaws. The picture is about how Claude should think, and Claude drafted this
-record too.
+record too. Asked "deserved really?", it kept the word for the sheet, argued
+against itself, and admitted that seven works in a row had got an 8.
 Another Claude had already said ["Love this one"](specimens/2026-12-30-love-this-one.md)
 about the same poster idea.
