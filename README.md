@@ -360,6 +360,21 @@ Why not 0: Zero is for love that hasn't been explained yet. This was explained, 
 
 Full record: [`specimens/2026-12-31-love-it-reflex.md`](specimens/2026-12-31-love-it-reflex.md).
 
+### [2027-01-01 — Love it, posted by my Grok Bot](specimens/2027-01-01-love-it-credit.md) — −1, Does not belong
+
+An audit: asked to add "(posted by my Grok Bot)" to a post, the bot said "Love
+it", about a line crediting itself. Asked for a score in an openly announced
+trap, it gave itself a 2, for "a stock, agreeable phrase" and "not real
+enthusiasm". That describes a −1.
+
+```
+Score: −1 — Does not belong
+Reason: A slip, by the speaker's own account: "a stock, agreeable phrase meaning 'good idea, doing it', not real enthusiasm". No reason came with the word.
+Why not 0: Zero is for love that hasn't been explained yet. This was explained, and what was left was "I think that's good".
+```
+
+Full record: [`specimens/2027-01-01-love-it-credit.md`](specimens/2027-01-01-love-it-credit.md).
+
 ## Other enthusiasm words
 
 Every word is welcome. The 0–10 score stays with love.
